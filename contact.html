@@ -19,20 +19,16 @@
 </ul>
 </nav>
 </header>
-
 <section class="page-banner contact-banner">
 <h1>About ExploreWorld</h1>
 <p>Your journey begins with us.</p>
 </section>
-
 <section class="about">
 <h2>Who We Are</h2>
 <p>ExploreWorld is a travel and tourism website created to help people discover beautiful destinations around the world. Our goal is to make travel planning simple, exciting and memorable for everyone.</p>
-
 <h2>Our Mission</h2>
 <p>Our mission is to inspire people to explore new places, experience different cultures and create unforgettable memories through travel.</p>
 </section>
-
 <section class="contact">
 <div class="contact-info">
 <h2>Contact Us</h2>
@@ -41,35 +37,29 @@
 <p><strong>Phone:</strong> +91 98765 43210</p>
 <p><strong>Address:</strong> India</p>
 </div>
-
 <div class="contact-form">
 <h2>Send Us a Message</h2>
 <form action="#" method="post">
 <label for="name">Full Name</label>
-<input type="text" id="name" placeholder="Enter your name" required>
-
+<input type="text" id="name" name="name" placeholder="Enter your name" required>
 <label for="email">Email Address</label>
-<input type="email" id="email" placeholder="Enter your email" required>
-
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
 <label for="destination">Choose Destination</label>
-<select id="destination" required>
+<select id="destination" name="destination" required>
 <option value="">Select a destination</option>
-<option>Manali</option>
-<option>Kashmir</option>
-<option>Goa</option>
-<option>Jaipur</option>
-<option>Dubai</option>
-<option>Switzerland</option>
+<option value="Manali">Manali</option>
+<option value="Kashmir">Kashmir</option>
+<option value="Goa">Goa</option>
+<option value="Jaipur">Jaipur</option>
+<option value="Dubai">Dubai</option>
+<option value="Switzerland">Switzerland</option>
 </select>
-
 <label for="message">Your Message</label>
-<textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
-
+<textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
 <button type="submit" class="btn">Send Message</button>
 </form>
 </div>
 </section>
-
 <footer>
 <p>© 2026 ExploreWorld. All Rights Reserved.</p>
 <p>Discover | Travel | Experience</p>
